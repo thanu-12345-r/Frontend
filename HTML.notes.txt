@@ -1,0 +1,41 @@
+1.HTML
+Hyper Text Mark Up Language
+It Is Used To Create The Web Pages On Browsers
+It is A Skeleton Like Structure
+
+Building Blocks Of html:
+Tags : An html includes both start tag and end tag like<fragment></fragment>.
+Attributes : Additional Information About The HTML Elements Is Called As Attributes And It Begins With Open Tags.
+Elements: An HTML Element Contains Start tag, End tag and Including The Content Is Called Element
+Ex:<h1>Content</h1>
+
+Heading Tags Are 6 Types:
+From h1 to h6 , the different between h1 to h6 is increasing to decrease in size
+
+p-tag-paragraph/description tag.
+Img-tag-embed images in html.
+sub tag-below the text Ex:chemical formulas,sup tags-above the text(Ex:powers)
+Center tag-align the text in center
+b tag- bold the text(thickness of the text),i tag-changes text to italic style.
+Marquee tag- to scrolling the text either left or right directions
+Mark Tag-to highlight text.
+Hr Tag-draw a line in horizontal.
+table tags-to create a table use table tag, in a table create rows use tr tags(table row),to create columns/heading use th tags(table heading),to include the data in tr use td tags (table data)
+<table border=1>
+<tr>
+<th>
+<th>
+<tr>
+<td>
+<td>
+</tr>
+</table>
+
+void Tags and Non- void Tags:elements with only start tag and don't have the end tag those types of element tags are called Void Tags
+Elements with both start tag and end tag those types of element tags are called "Non-void Tags".
+
+BLOCK-LEVEL ELEMENTS: Elements start in a new line and occupy the total width of their elements,Ex:heading tags,p,img,etc...
+INLINE-LEVEL ELEMENTS: Elements don't start in a new line and are occupied only by their needed width,Ex:br,hr,b,i,etc...
+
+
+
